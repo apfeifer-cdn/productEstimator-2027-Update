@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimator_Decorations__c</fullName>
+    <description>When Estimator Usage = Product, the allowed Decoration options.</description>
+    <inlineHelpText>When Estimator Usage = Product, the allowed Decoration options.</inlineHelpText>
+    <label>Estimator Decorations</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FlatEmbroidery</fullName>
+                <default>false</default>
+                <label>Flat Embroidery</label>
+            </value>
+            <value>
+                <fullName>SublimationPatch</fullName>
+                <default>false</default>
+                <label>Sublimated Patch</label>
+            </value>
+            <value>
+                <fullName>FeltApplique</fullName>
+                <default>false</default>
+                <label>Felt Patch/Applique</label>
+            </value>
+            <value>
+                <fullName>FauxLeatherPatch</fullName>
+                <default>false</default>
+                <label>Faux Leather Patch w/Laser Etching</label>
+            </value>
+            <value>
+                <fullName>FauxSuedePatch</fullName>
+                <default>false</default>
+                <label>Faux Suede Patch w/Laser Etching</label>
+            </value>
+            <value>
+                <fullName>3DPrintLettering</fullName>
+                <default>false</default>
+                <label>3D Print - Lettering</label>
+            </value>
+            <value>
+                <fullName>3DPrintSmallLogo</fullName>
+                <default>false</default>
+                <label>3D Print - Small Logo</label>
+            </value>
+            <value>
+                <fullName>3DPrintPatch</fullName>
+                <default>false</default>
+                <label>3D Print - Patch</label>
+            </value>
+            <value>
+                <fullName>3DPrintLargeLogo</fullName>
+                <default>false</default>
+                <label>3D Print - Large Logo</label>
+            </value>
+            <value>
+                <fullName>WovenLabel</fullName>
+                <default>false</default>
+                <label>Woven Label</label>
+            </value>
+            <value>
+                <fullName>3DEMBROIDERY</fullName>
+                <default>false</default>
+                <label>3D Embroidery</label>
+            </value>
+            <value>
+                <fullName>TwillApplique</fullName>
+                <default>false</default>
+                <label>Twill Applique/Patch</label>
+            </value>
+            <value>
+                <fullName>customvisorrope</fullName>
+                <default>false</default>
+                <label>Custom Visor Rope</label>
+            </value>
+            <value>
+                <fullName>sublimatedtablooplabel</fullName>
+                <default>false</default>
+                <label>Sublimated Tab/Loop Label</label>
+            </value>
+            <value>
+                <fullName>sublimatedlabel</fullName>
+                <default>false</default>
+                <label>Sublimated Main Label</label>
+            </value>
+            <value>
+                <fullName>C24-10843</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>3D Embroidery</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>8</visibleLines>
+</CustomField>
